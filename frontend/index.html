@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="scanline">
+  <header class="hdr">
+    <div class="logo">SafePath</div>
+    <div class="status">
+      <div class="dot online"></div>
+      STATUS: ONLINE
+    </div>
+  </header>
+
+  <div class="workspace">
+    <div class="left-panel">
+      <div class="panel-title">Controls</div>
+      <button class="btn active">Scan Mode</button>
+      <button class="btn">Path Mode</button>
+      <button class="btn">Alert Mode</button>
+    </div>
+
+    <div class="map-panel">
+      <div class="panel-title">Live Map</div>
+      <div class="map-container">
+        <div class="map-grid"></div>
+        <canvas id="map"></canvas>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="panel-title">Alerts</div>
+      <button class="btn">Evac Route 1</button>
+      <button class="btn">Bridge Status</button>
+      <button class="btn danger">Emergency</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>[SYS]</span>
+    <span>All systems operational - 14:32:47</span>
+  </div>
+</body>
+</html>

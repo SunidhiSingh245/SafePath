@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap');
+
+/* ─────────────────────────────
+   ROOT VARIABLES
+───────────────────────────── */
+:root {
+  --bg: #080c10;
+  --bg2: #0a0f14;
+  --panel: #0b1018;
+
+  --border: #1e3040;
+  --text: #cdd9e5;
+  --muted: #6b7f93;
+
+  --accent: #00e5ff;
+  --danger: #ff3030;
+  --warn: #ffaa00;
+  --safe: #00ff88;
+
+  --mono: 'Share Tech Mono', monospace;
+  --body: 'Rajdhani', sans-serif;
+  --display: 'Orbitron', sans-serif;
+}
+
+/* ─────────────────────────────
+   RESET
+───────────────────────────── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  overflow: hidden;
+}
+
+/* ─────────────────────────────
+   LAYOUT
+───────────────────────────── */
+#wrap {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBARS */
+#left, #right {
+  width: 240px;
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+  padding: 12px;
+  overflow-y: auto;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+#right {
+  border-right: none;
+  border-left: 1px solid var(--border);
+}
+
+/* CENTER CANVAS */
+#center {
+  flex: 1;
+  position: relative;
+  background: var(--bg2);
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+}
+
+/* ─────────────────────────────
+   SIMPLE UI ELEMENTS
+───────────────────────────── */
+.title {
+  font-family: var(--display);
+  font-size: 14px;
+  color: var(--accent);
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.section {
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.label {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.button {
+  width: 100%;
+  padding: 8px;
+  margin: 4px 0;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  font-family: var(--mono);
+  transition: 0.2s;
+}
+
+.button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ─────────────────────────────
+   STATUS COLORS
+───────────────────────────── */
+.safe { color: var(--safe); }
+.danger { color: var(--danger); }
+.warn { color: var(--warn); }
+.accent { color: var(--accent); }
+
+/* ─────────────────────────────
+   INFO BOX
+───────────────────────────── */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* ─────────────────────────────
+   NODE INFO TAGS
+───────────────────────────── */
+.tag {
+  display: inline-block;
+  padding: 2px 6px;
+  margin: 2px;
+  font-size: 10px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.tag.accent {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ─────────────────────────────
+   SCROLLBAR
+───────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e3040;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
